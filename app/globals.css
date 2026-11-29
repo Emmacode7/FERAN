@@ -68,3 +68,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--grey);font-size:14px;color
 .btn{transition:transform .25s ease,opacity .25s}.btn:hover{transform:translateY(-2px)}
 [role=tab]{transition:background .25s,color .25s,border-color .25s}
 @media(prefers-reduced-motion:reduce){.js .fi:not(.in){opacity:1;transform:none}[role=tabpanel],.menu[open] div{animation:none!important}.card .more{transition:none}}
+
+.hr{display:flex;align-items:center;gap:18px}
+.tg{all:unset;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--grey);border-radius:99px;font-size:16px;color:var(--ink);transition:border-color .25s}.tg:hover{border-color:var(--blue)}.tg:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+body,header,footer{transition:background-color .35s ease,color .35s ease,border-color .35s ease}
