@@ -54,3 +54,17 @@ footer{padding:32px 0 48px;border-top:1px solid var(--grey);font-size:14px;color
 .cs .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:24px 0}.cs .facts div{background:var(--card);border:1px solid var(--grey);border-radius:6px;padding:14px}.cs .facts small{display:block;color:var(--mute);font-size:13px}.cs .facts b{font:700 16px 'Space Grotesk',sans-serif}
 .cs .sh{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:20px 0}.cs .sh figure{margin:0}.cs .sh img{width:100%;height:auto;display:block;border:1px solid var(--grey);border-radius:6px}.cs figcaption,.cs .note{font-size:14px;color:var(--mute)}
 .cs .box{background:var(--card);border:1px solid var(--grey);border-left:4px solid var(--blue);border-radius:6px;padding:14px 18px}.cs .reels{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}.cs .reels a{display:inline-block;padding:10px 16px;border:1px solid var(--blue);border-radius:99px;text-decoration:none}.cs .n{display:flex;gap:28px;flex-wrap:wrap}.cs .n b{font-size:48px}.cs ul{padding-left:20px}
+
+#work .g{align-items:start}
+.ch{all:unset;display:block;width:100%;box-sizing:border-box;cursor:pointer}.ch:focus-visible{outline:3px solid var(--blue);outline-offset:6px;border-radius:4px}
+.card .more{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .5s cubic-bezier(.22,.61,.36,1),opacity .4s ease,visibility 0s linear .5s}
+.card.open .more{grid-template-rows:1fr;opacity:1;visibility:visible;transition-delay:0s}.card .mi{overflow:hidden;min-height:0}
+.card:hover,.card.open{border-color:var(--blue)}
+.fi{transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1),border-color .3s}
+.js .fi:not(.in){opacity:0;transform:translateY(28px)}
+.rv{transition:none!important}.js .rv:not(.in){opacity:1;transform:none}
+@keyframes pin{from{opacity:0;transform:translateY(10px)}}
+[role=tabpanel]:not([hidden]){animation:pin .45s cubic-bezier(.22,.61,.36,1)}.menu[open] div{animation:pin .3s ease}
+.btn{transition:transform .25s ease,opacity .25s}.btn:hover{transform:translateY(-2px)}
+[role=tab]{transition:background .25s,color .25s,border-color .25s}
+@media(prefers-reduced-motion:reduce){.js .fi:not(.in){opacity:1;transform:none}[role=tabpanel],.menu[open] div{animation:none!important}.card .more{transition:none}}
