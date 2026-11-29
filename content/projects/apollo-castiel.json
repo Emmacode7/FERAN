@@ -1,0 +1,53 @@
+{
+ "slug": "apollo-castiel",
+ "title": "Apollo-Castiel Creative Agency — FERAN",
+ "description": "Founder note: Sonoiki Emmanuel (FERAN) is co-founder and CMO of Apollo-Castiel Creative Agency, an early-stage branding and creative technology company.",
+ "tag": "Co-founded · Early stage",
+ "h1": "Apollo-Castiel Creative Agency",
+ "subtitle": "A registered branding and creative technology company, still being built.",
+ "facts": [
+  {
+   "label": "My role",
+   "html": "Co-founder &amp; CMO"
+  },
+  {
+   "label": "Since",
+   "html": "November 2024"
+  },
+  {
+   "label": "Services",
+   "html": "Branding, web development, graphic design, audio production"
+  },
+  {
+   "label": "Stage",
+   "html": "Early"
+  }
+ ],
+ "sections": [
+  {
+   "label": "What it is",
+   "title": "A creative agency, from the ground up.",
+   "html": "<p>Apollo-Castiel offers branding, web development, graphic design and audio production. We’re in the early stages: developing our own brand identity, building our digital presence and preparing our service offerings.</p>"
+  },
+  {
+   "label": "My contribution",
+   "title": "Marketing and advertising.",
+   "html": "<p>As co-founder and CMO, I contribute to the agency’s marketing, mainly basic marketing activities and advertising, as we work towards establishing the business and attracting clients.</p>"
+  },
+  {
+   "label": "What we’ve built",
+   "title": "Our own website.",
+   "html": "<p>The team designed and built the agency’s website. I contributed to the frontend build, and a teammate worked on the backend. It hasn’t launched publicly yet.</p>"
+  },
+  {
+   "label": "The portfolio",
+   "title": "Starting with one real project.",
+   "html": "<p>The agency portfolio is still being assembled, and there’s no long client list to show. The first entry is the <a href=\"/work/osmi/\">One Square Metre Initiative</a>, a live platform I designed and developed on my own.</p>"
+  },
+  {
+   "label": "Where it goes next",
+   "title": "Honest about the stage.",
+   "html": "<p>This page will grow into a full case study once the agency’s site is live and its first client work is public. Until then, I’d rather show you what exists than claim what doesn’t.</p>"
+  }
+ ]
+}

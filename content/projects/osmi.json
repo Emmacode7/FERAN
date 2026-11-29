@@ -1,0 +1,58 @@
+{
+ "slug": "osmi",
+ "title": "One Square Metre Initiative — FERAN",
+ "description": "Case study: a live platform that lets people buy land one square metre at a time. Designed and developed solo by Sonoiki Emmanuel (FERAN).",
+ "tag": "Built by me · Live",
+ "h1": "One Square Metre Initiative",
+ "subtitle": "A live platform that lets people buy land one square metre at a time.",
+ "facts": [
+  {
+   "label": "My role",
+   "html": "Sole designer &amp; developer"
+  },
+  {
+   "label": "Client",
+   "html": "Leisure Court"
+  },
+  {
+   "label": "Status",
+   "html": "Live"
+  },
+  {
+   "label": "Evidence",
+   "html": "<a href=\"https://onesquaremetre.leisurecourt.ng/\">Visit the site ↗</a>"
+  }
+ ],
+ "sections": [
+  {
+   "label": "What it is",
+   "title": "Land, in small portions.",
+   "html": "<p>OSMI is a web platform for Leisure Court that lets buyers own land in small portions, from 5 square metres, instead of buying a whole plot. A visitor creates an account, chooses a plot, pays online and receives an ownership certificate by email.</p>"
+  },
+  {
+   "label": "Why it was built",
+   "title": "From an idea to a working product.",
+   "html": "<p>The concept is simple: buy a fraction instead of a full plot. My job was to turn that idea into something people can actually use, with accounts, payments and proof of ownership handled online.</p>"
+  },
+  {
+   "label": "My contribution",
+   "title": "Everything, end to end.",
+   "html": "<p>I designed the interface and built both the frontend and the backend on my own. That includes:</p><ul><li>Sign-up with email verification, login and password reset</li><li>Plot selection and checkout with online payment</li><li>Automated PDF ownership certificates, emailed to the buyer</li><li>A dashboard showing each buyer’s plots, plus price history</li><li>A referral system with shareable links</li><li>Sell-back requests, next-of-kin and profile details</li><li>A land-value growth widget</li></ul>"
+  },
+  {
+   "label": "Tools",
+   "title": "What it runs on.",
+   "html": "<p>HTML, CSS and JavaScript on the frontend. A Node/Express backend (moved from Google Apps Script) with a Supabase Postgres database. Paystack for payments, Brevo for email, and the Google Docs and Drive APIs for certificates.</p>"
+  },
+  {
+   "label": "Challenges",
+   "title": "What got difficult.",
+   "html": "<ul><li><b>Reliable payments.</b> Verifying payments correctly, including bank transfers, and making sure every purchase produces a certificate.</li><li><b>Certificates at scale.</b> Automated certificate generation hit Google account limits, so I reworked how the system authenticates with Google.</li><li><b>A live migration.</b> I moved the backend to a dedicated service while keeping the same API, so existing accounts kept working.</li><li><b>Hardening.</b> Server-side price checks, rate limiting and safer error handling.</li></ul>"
+  },
+  {
+   "label": "Outcome",
+   "title": "Real people, real purchases.",
+   "html": "<div class=\"n\"><div><b>90+</b><small>registered accounts</small></div><div><b>20+</b><small>completed purchases</small></div></div><p class=\"sm\" style=\"color:var(--mute);font-size:14px\">Platform records, as of November 2026.</p><p><a class=\"btn\" href=\"https://onesquaremetre.leisurecourt.ng/\">Visit the live site ↗</a></p>"
+  }
+ ]
+}
