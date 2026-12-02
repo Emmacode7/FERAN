@@ -72,3 +72,11 @@ footer{padding:32px 0 48px;border-top:1px solid var(--grey);font-size:14px;color
 .hr{display:flex;align-items:center;gap:18px}
 .tg{all:unset;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--grey);border-radius:99px;font-size:16px;color:var(--ink);transition:border-color .25s}.tg:hover{border-color:var(--blue)}.tg:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 body,header,footer{transition:background-color .35s ease,color .35s ease,border-color .35s ease}
+
+.script span{display:inline-block}.script .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.script{transition:color .4s}
+.cx .script{color:var(--blue)!important}.cx .script span:not(.sr){animation:wave 1.1s ease-in-out infinite;animation-delay:calc(var(--i)*.07s)}
+@keyframes wave{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-.09em) rotate(-3deg)}70%{transform:translateY(.05em) rotate(2deg)}}
+.cx #splash{animation:drift 2.6s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translate(0,0) rotate(0)}33%{transform:translate(-7px,-5px) rotate(-1.2deg)}66%{transform:translate(5px,4px) rotate(1deg)}}
+.tap{display:none}@media(hover:none){.tap{display:block}.ch strong::after{content:' +';color:var(--blue)}.card.open .ch strong::after{content:' −'}}
+@media(prefers-reduced-motion:reduce){.cx .script span,.cx #splash{animation:none!important}}
