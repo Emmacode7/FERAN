@@ -1,0 +1,59 @@
+{
+ "slug": "ease",
+ "title": "E.A.S.E. — FERAN",
+ "description": "Case study: E.A.S.E., a Nigerian tax platform in development. Created and built solo by Sonoiki Emmanuel (FERAN).",
+ "tag": "Built by me · In development",
+ "h1": "E.A.S.E.",
+ "subtitle": "Efficient Accounting Solutions for Everyone: a Nigerian tax platform that makes personal income tax simple.",
+ "facts": [
+  {
+   "label": "My role",
+   "html": "Product creator &amp; solo developer"
+  },
+  {
+   "label": "Status",
+   "html": "In development, not yet public"
+  },
+  {
+   "label": "Accuracy",
+   "html": "Rules reviewed with a tax lawyer"
+  },
+  {
+   "label": "Built with",
+   "html": "Next.js, TypeScript, Tailwind CSS, Prisma, PostgreSQL"
+  }
+ ],
+ "sections": [
+  {
+   "label": "What it is",
+   "title": "Tax, without the struggle.",
+   "html": "<p>E.A.S.E. is a platform where individuals and businesses can work out what they owe without wrestling with complicated calculations. The Personal Income Tax calculator is built. Company Income Tax is planned for a later phase.</p>"
+  },
+  {
+   "label": "Why I’m building it",
+   "title": "Make it accessible.",
+   "html": "<p>I created E.A.S.E. to make tax calculations easier and more accessible for Nigerians and businesses, so people can calculate their obligations accurately without having to fight through the complexity.</p>"
+  },
+  {
+   "label": "My contribution",
+   "title": "Product and engineering, alone.",
+   "html": "<p>I conceived E.A.S.E. and I’m developing it independently: the frontend, the backend, the database architecture and the application logic. I work with a tax lawyer who interprets the legislation, sets the calculation rules and reviews the results. I turn those rules into working application logic and validate the output with the lawyer.</p>"
+  },
+  {
+   "label": "Challenges",
+   "title": "Accuracy comes first.",
+   "html": "<p>Tax rules have to become precise logic, and every result has to match the law. That is why the rules are reviewed with a lawyer and why I’m still refining and validating the calculations before launch.</p>"
+  },
+  {
+   "label": "Status and next steps",
+   "title": "Not live yet, and honest about it.",
+   "html": "<p>E.A.S.E. hasn’t launched, so there are no usage numbers to show. The interface, authentication, dashboard and Personal Income Tax calculator are built. Next: finish validating the calculations. Company Income Tax comes later.</p>"
+  },
+  {
+   "label": "Evidence",
+   "title": "Screens from the current build.",
+   "html": "<div class=\"sh\">\n<figure><img alt=\"E.A.S.E. landing page with the headline Nigerian tax, finally simple and a sample tax estimate card\" loading=\"lazy\" src=\"/ease-1.webp\"/><figcaption>Landing page</figcaption></figure>\n<figure><img alt=\"E.A.S.E. dashboard showing estimated tax due, filing status and recent activity\" loading=\"lazy\" src=\"/ease-2.webp\"/><figcaption>Dashboard</figcaption></figure>\n<figure><img alt=\"E.A.S.E. personal income tax calculator with income and deduction fields\" loading=\"lazy\" src=\"/ease-3.webp\"/><figcaption>Personal Income Tax calculator</figcaption></figure>\n<figure><img alt=\"E.A.S.E. tax filing detail page showing income, deductions and payment history\" loading=\"lazy\" src=\"/ease-4.webp\"/><figcaption>Filing detail</figcaption></figure></div>\n<p class=\"note\">Screenshots are from a local development build using demo data and a sample user. E.A.S.E. is a calculator and not tax advice.</p>"
+  }
+ ],
+ "theme": "ease"
+}

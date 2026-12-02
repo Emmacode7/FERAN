@@ -54,5 +54,6 @@
    "title": "Screens from the current build.",
    "html": "<div class=\"sh\">\n<figure><img alt=\"E.A.S.E. landing page with the headline Nigerian tax, finally simple and a sample tax estimate card\" loading=\"lazy\" src=\"/ease-1.webp\"/><figcaption>Landing page</figcaption></figure>\n<figure><img alt=\"E.A.S.E. dashboard showing estimated tax due, filing status and recent activity\" loading=\"lazy\" src=\"/ease-2.webp\"/><figcaption>Dashboard</figcaption></figure>\n<figure><img alt=\"E.A.S.E. personal income tax calculator with income and deduction fields\" loading=\"lazy\" src=\"/ease-3.webp\"/><figcaption>Personal Income Tax calculator</figcaption></figure>\n<figure><img alt=\"E.A.S.E. tax filing detail page showing income, deductions and payment history\" loading=\"lazy\" src=\"/ease-4.webp\"/><figcaption>Filing detail</figcaption></figure></div>\n<p class=\"note\">Screenshots are from a local development build using demo data and a sample user. E.A.S.E. is a calculator and not tax advice.</p>"
   }
- ]
+ ],
+ "theme": "ease"
 }
