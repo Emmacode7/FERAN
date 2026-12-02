@@ -53,6 +53,12 @@
    "label": "Outcome",
    "title": "Real people, real purchases.",
    "html": "<div class=\"n\"><div><b>90+</b><small>registered accounts</small></div><div><b>20+</b><small>completed purchases</small></div></div><p class=\"sm\" style=\"color:var(--mute);font-size:14px\">Platform records, as of November 2026.</p><p><a class=\"btn\" href=\"https://onesquaremetre.leisurecourt.ng/\">Visit the live site ↗</a></p>"
+  },
+  {
+   "label": "Screens",
+   "title": "The live site.",
+   "html": "<div class=\"sh\"><figure><img loading=\"lazy\" src=\"/osmi-1.webp\" alt=\"OSMI landing page headline: Own land, one square metre at a time\"><figcaption>Landing page</figcaption></figure><figure><img loading=\"lazy\" src=\"/osmi-2.webp\" alt=\"OSMI how-it-works section with four steps from account to growing ownership\"><figcaption>How it works</figcaption></figure><figure><img loading=\"lazy\" src=\"/osmi-3.webp\" alt=\"OSMI section showing a sample ownership certificate and the mobile dashboard\"><figcaption>Certificates and dashboard</figcaption></figure></div><p class=\"note\">Screenshots of the live platform. Marketing figures on the homepage belong to Leisure Court and are not my results.</p>"
   }
- ]
+ ],
+ "theme": "osmi"
 }
