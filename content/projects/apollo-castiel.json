@@ -49,5 +49,6 @@
    "title": "Honest about the stage.",
    "html": "<p>This page will grow into a full case study once the agency’s site is live and its first client work is public. Until then, I’d rather show you what exists than claim what doesn’t.</p>"
   }
- ]
+ ],
+ "theme": "apollo"
 }
