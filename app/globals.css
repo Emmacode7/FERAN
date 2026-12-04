@@ -144,7 +144,7 @@ body,header,footer{transition:background-color .35s ease,color .35s ease,border-
 .theme-lc .btn{background:var(--am);color:#fff}.theme-lc .box{border-left-color:var(--am)}.theme-lc .reels a{border-color:var(--am);color:var(--ink)}
 .theme-apollo{--bg:#121212;--ink:#FAFAFA;--card:#1A1A1A;--grey:#2E2E2E;--mute:#B3B3B3;--blue:#FF8A1F;--or:#FF7B00;background:var(--bg);color:var(--ink);padding-bottom:20px}
 .theme-apollo .hd{position:relative;overflow:hidden;isolation:isolate;margin-top:24px;padding:56px 32px 44px;border-radius:12px;background:#0B0B0B;border:1px solid #2E2E2E}
-.theme-apollo .hd::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.5px) 0 0/22px 22px,radial-gradient(circle at 90% 0%,rgba(255,123,0,.28),transparent 55%)}
+.theme-apollo .hd::before{content:"";position:absolute;inset:0;z-index:-1;background:url(/acca-mark.webp) no-repeat right 40px center/230px,radial-gradient(circle at 90% 0%,rgba(255,123,0,.28),transparent 55%)}
 .theme-apollo .hd::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#FF7B00,rgba(255,123,0,.5),transparent)}
 .theme-apollo .hd h1,.theme-apollo main section h2{font-family:Inter,sans-serif!important;font-weight:800;letter-spacing:-.02em}
 .theme-apollo .hd h1{background:linear-gradient(90deg,#fff 10%,#FFB067 55%,#FF7B00);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -153,3 +153,23 @@ body,header,footer{transition:background-color .35s ease,color .35s ease,border-
 .theme-apollo .lab,.theme-apollo .tag{font-family:Inter,sans-serif!important;font-size:13px;font-weight:600;letter-spacing:.16em}
 .theme-apollo .facts>div{background:#1A1A1A;border:1px solid #2E2E2E;box-shadow:0 18px 30px -18px rgba(255,123,0,.25)}.theme-apollo .btn{background:var(--or);color:#fff}
 @media(max-width:759px){.theme-lc .hd{padding:36px 20px 80px}.theme-apollo .hd{padding:40px 20px 32px}}
+
+.tg{width:46px;height:26px;border-radius:99px;position:relative;display:block;background:var(--card);border:1px solid var(--grey);cursor:pointer;font-size:0}
+.tgk{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--ink);transition:transform .3s cubic-bezier(.22,.61,.36,1),background .3s}
+[data-theme=dark] .tg .tgk{transform:translateX(20px)}.tg:hover{border-color:var(--blue)}
+.sh{align-items:start}.theme-osmi .sh{grid-template-columns:1fr}
+.theme-apollo .brand{display:block;height:46px;width:auto;margin-bottom:30px}
+.theme-apollo .sh figure{background:var(--card);border:1px solid var(--grey);border-radius:12px;padding:8px}
+.btn,.chip,.send,.reels a,[role=tab]{transition:transform .25s ease,box-shadow .25s ease,background-color .25s,color .25s,border-color .25s}
+.btn:hover{box-shadow:0 12px 22px -12px rgba(0,0,0,.45)}.btn:active,.reels a:active,.chip:active{transform:scale(.97)}
+.btn.o:hover{background:var(--ink);color:var(--bg)}
+.reels a:hover{background:var(--blue);color:var(--bg);transform:translateY(-3px);box-shadow:0 14px 22px -12px rgba(0,0,0,.45)}
+.theme-lc .reels a:hover{background:var(--am);color:#fff}
+nav a{position:relative}nav a::after{content:"";position:absolute;left:0;bottom:-5px;height:2px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}nav a:hover::after{transform:scaleX(1)}
+[role=tab]:hover{border-color:var(--blue)}.cs a{transition:color .2s}
+@media(max-width:759px){.theme-apollo .hd::before{background-size:150px,auto}}
+
+.n span{display:block;margin:6px 0 12px}.n b{font-variant-numeric:tabular-nums}
+.n em{display:inline-block;font:600 11px Inter,sans-serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);border:1.5px solid var(--blue);border-radius:4px;padding:3px 8px;opacity:0;transform:rotate(-3deg) scale(1.6);transition:opacity .25s ease,transform .35s cubic-bezier(.3,1.6,.5,1)}
+.n.done em{opacity:1;transform:rotate(-3deg) scale(1)}
+@media(prefers-reduced-motion:reduce){.n em{opacity:1;transform:rotate(-3deg)}}

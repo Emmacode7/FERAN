@@ -45,10 +45,17 @@
    "html": "<p>The agency portfolio is still being assembled, and there’s no long client list to show. The first entry is the <a href=\"/work/osmi/\">One Square Metre Initiative</a>, a live platform I designed and developed on my own.</p>"
   },
   {
+   "label": "Agency work",
+   "title": "Brand identity from the studio.",
+   "html": "<div class=\"sh\"><figure><img loading=\"lazy\" src=\"/acca-design-1.webp\" alt=\"Blume brand identity: a rose logo and wordmark on silk, a perfume bottle and a peach panel\"><figcaption>Blume</figcaption></figure><figure><img loading=\"lazy\" src=\"/acca-design-2.webp\" alt=\"Greenette brand identity: a leaf pattern, wordmark, tote bag, stickers and shop sign\"><figcaption>Greenette</figcaption></figure></div><p class=\"note\">Brand identity work from the agency, designed by the team. It is not my design work.</p>"
+  },
+  {
    "label": "Where it goes next",
    "title": "Honest about the stage.",
    "html": "<p>This page will grow into a full case study once the agency’s site is live and its first client work is public. Until then, I’d rather show you what exists than claim what doesn’t.</p>"
   }
  ],
- "theme": "apollo"
+ "theme": "apollo",
+ "logo": "/acca-logo.webp",
+ "logoAlt": "Apollo-Castiel Creative Agency logo"
 }

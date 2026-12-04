@@ -26,4 +26,7 @@ d.getElementById('f').onsubmit=e=>{e.preventDefault();const f=new FormData(e.tar
 const fi=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');setTimeout(()=>{t.style.transitionDelay=''},1600);fi.unobserve(t)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
 const els=[...d.querySelectorAll('.hero>*,.lab,h2,.band>p,.band .g>*,.wrap>.g>*,[role=tablist],#p1,.tl li,.cta>*,.wrap>p')];
 els.forEach(el=>{el.classList.add('fi');const sib=[...el.parentElement.children].filter(x=>els.includes(x));el.style.transitionDelay=(sib.indexOf(el)*90)+'ms';fi.observe(el)});
+const nums=[...d.querySelectorAll('.n b[data-to]')];
+const run=b=>{const v=+b.dataset.to,dec=+b.dataset.dec,suf=b.dataset.suf,t0=performance.now(),c=b.closest('.n');const tick=t=>{const p=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-p,3);b.textContent=(v*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(tick);else c.classList.add('done')};requestAnimationFrame(tick)};
+if(R){nums.forEach(b=>b.closest('.n').classList.add('done'))}else{nums.forEach(b=>{b.textContent='0'+b.dataset.suf});const no=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);no.unobserve(e.target)}}),{threshold:.6});nums.forEach(b=>no.observe(b))}
 })()},[]);return null}
