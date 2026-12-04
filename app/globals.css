@@ -173,3 +173,5 @@ nav a{position:relative}nav a::after{content:"";position:absolute;left:0;bottom:
 .n em{display:inline-block;font:600 11px Inter,sans-serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);border:1.5px solid var(--blue);border-radius:4px;padding:3px 8px;opacity:0;transform:rotate(-3deg) scale(1.6);transition:opacity .25s ease,transform .35s cubic-bezier(.3,1.6,.5,1)}
 .n.done em{opacity:1;transform:rotate(-3deg) scale(1)}
 @media(prefers-reduced-motion:reduce){.n em{opacity:1;transform:rotate(-3deg)}}
+
+.logo svg{display:block;height:22px;width:auto;overflow:visible}.logo circle{transition:transform .3s cubic-bezier(.3,1.6,.5,1);transform-box:fill-box;transform-origin:center}.logo:hover circle{transform:scale(1.5)}
