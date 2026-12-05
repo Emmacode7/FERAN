@@ -1,0 +1,59 @@
+{
+ "slug": "movie-vault",
+ "theme": "mv",
+ "title": "Movie Vault — FERAN",
+ "description": "Case study: Movie Vault, an independent movie and TV clip account built and edited by Sonoiki Emmanuel (FERAN), with 90-day Instagram insights.",
+ "tag": "Built by me · Independent · Ongoing",
+ "h1": "Movie Vault",
+ "subtitle": "A movie and TV clip account I grew from scratch, learning what makes short-form video work.",
+ "facts": [
+  {
+   "label": "My role",
+   "html": "Creator and editor"
+  },
+  {
+   "label": "Handle",
+   "html": "@movievaulttv"
+  },
+  {
+   "label": "Followers",
+   "html": "13K+"
+  },
+  {
+   "label": "Insights period",
+   "html": "5 Sep – 4 Dec 2026"
+  }
+ ],
+ "sections": [
+  {
+   "label": "What it is",
+   "title": "Scenes that hold attention.",
+   "html": "<p>Movie Vault is an Instagram account I started and run on my own. I curate and edit scenes from existing films and series, mostly suspense, horror and thriller, into short vertical videos. It is curation and editing, not original footage.</p>"
+  },
+  {
+   "label": "Why I run it",
+   "title": "Learning by doing.",
+   "html": "<p>It’s my practice ground for short-form content: finding the moment worth showing, writing the opening hook, pacing the edit for retention, and reading what the audience does next.</p>"
+  },
+  {
+   "label": "What I do",
+   "title": "The whole loop.",
+   "html": "<ul><li>Identify the engaging moments and select the right sections</li><li>Edit them into short vertical videos</li><li>Write hooks and captions</li><li>Tune pacing to keep people watching and engaging</li></ul>"
+  },
+  {
+   "label": "Results",
+   "title": "Last 90 days.",
+   "html": "<div class=\"n\"><div><b>14M</b><small>reel views</small></div><div><b>9.3M</b><small>viewers</small></div><div><b>870K</b><small>likes</small></div><div><b>426K</b><small>shares</small></div><div><b>88K</b><small>saves</small></div><div><b>81</b><small>reels published</small></div></div><p class=\"note\">Instagram insights, 5 Sep – 4 Dec 2026. My most-viewed reel passed 11 million views, and several others passed one million.</p>"
+  },
+  {
+   "label": "Audience",
+   "title": "Who’s watching.",
+   "html": "<p>About 59% of followers are in the United States, followed by the United Kingdom (5.3%) and India (4.1%). Most are aged 25 to 44, and the split is close to even: 51% women and 49% men.</p>"
+  },
+  {
+   "label": "Evidence",
+   "title": "Straight from Instagram.",
+   "html": "<div class=\"sh\"><figure><img loading=\"lazy\" src=\"/mv-1.webp\" alt=\"Instagram account insights for @movievaulttv: 14M reel views, 9.3M viewers, 870K likes, 426K shares, 88K saves, 81 reels\"><figcaption>Account insights, 90 days</figcaption></figure><figure><img loading=\"lazy\" src=\"/mv-2.webp\" alt=\"Follower insights: 13,072 followers, gender split, age ranges, top countries and cities\"><figcaption>Follower insights</figcaption></figure></div><p class=\"note\">Insights exported from Instagram. The footage belongs to its original owners; this account curates and edits it.</p>"
+  }
+ ]
+}
