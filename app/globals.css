@@ -175,3 +175,13 @@ nav a{position:relative}nav a::after{content:"";position:absolute;left:0;bottom:
 @media(prefers-reduced-motion:reduce){.n em{opacity:1;transform:rotate(-3deg)}}
 
 .logo svg{display:block;height:22px;width:auto;overflow:visible}.logo circle{transition:transform .3s cubic-bezier(.3,1.6,.5,1);transform-box:fill-box;transform-origin:center}.logo:hover circle{transform:scale(1.5)}
+
+/* proof of work: one column, large, like the OSMI page */
+.sh,.theme-osmi .sh{grid-template-columns:1fr!important;gap:22px}
+.theme-apollo .sh figure{max-width:560px;margin-left:auto;margin-right:auto}
+/* depth: a restrained glass feel on cards and frames */
+.card,.n,[role=tabpanel],.sh figure{background-image:linear-gradient(180deg,rgba(255,255,255,.6),rgba(255,255,255,0) 45%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 1px 2px rgba(20,20,20,.06),0 18px 30px -18px rgba(20,20,20,.3);transition:box-shadow .3s ease,border-color .3s,transform .3s}
+[data-theme=dark] .card,[data-theme=dark] .n,[data-theme=dark] [role=tabpanel],[data-theme=dark] .sh figure{background-image:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,0) 45%);box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 1px 2px rgba(0,0,0,.4),0 20px 34px -18px rgba(0,0,0,.7)}
+.card:hover,.n:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 2px 4px rgba(20,20,20,.08),0 26px 40px -18px rgba(20,20,20,.38)}
+.sh figure{position:relative;overflow:hidden}.sh figure::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.26) 0,rgba(255,255,255,0) 36%)}
+[data-theme=dark] .sh figure::after{background:linear-gradient(115deg,rgba(255,255,255,.1) 0,rgba(255,255,255,0) 36%)}
