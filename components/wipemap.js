@@ -1,0 +1,1 @@
+export const W={osmi:['#124131','#D97706','One Square Metre Initiative'],ease:['#0A1730','#7DA2FF','E.A.S.E.'],'leisure-court':['#1F513F','#F39C0B','Leisure Court media'],'apollo-castiel':['#0B0B0B','#FF7B00','Apollo-Castiel Creative Agency'],'movie-vault':['#050505','#E11D2E','Movie Vault'],home:['#1F3DFF','#FFFFFF','FERAN.']};

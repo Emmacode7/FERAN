@@ -209,3 +209,26 @@ nav a{position:relative}nav a::after{content:"";position:absolute;left:0;bottom:
 .band .g>div{background-color:var(--bg);border:1px solid var(--grey);background-image:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 50%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 14px 24px -16px rgba(20,20,20,.35);transition:transform .3s ease,box-shadow .3s ease,opacity .8s}
 [data-theme=dark] .band .g>div{background-image:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,0) 50%);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 14px 24px -16px rgba(0,0,0,.7)}
 .band .g>div:hover{transform:translateY(-3px)}
+
+/* Apollo-Castiel and Movie Vault now follow the light/dark switch; their banners stay as dark brand 'stages' */
+.theme-apollo{--bg:#FAF9F7;--ink:#141414;--card:#fff;--grey:#E6E2DA;--mute:#5F5F5F;--blue:#C25A00;--or:#E86A00}
+[data-theme=dark] .theme-apollo{--bg:#121212;--ink:#FAFAFA;--card:#1A1A1A;--grey:#2E2E2E;--mute:#B3B3B3;--blue:#FF8A1F;--or:#FF7B00}
+.theme-mv{--bg:#F6F2EC;--ink:#141414;--card:#fff;--grey:#E4DDD3;--mute:#5F5A52;--blue:#C4161F;--rd:#D61F2C}
+[data-theme=dark] .theme-mv{--bg:#0B0B0C;--ink:#F3F0EA;--card:#151516;--grey:#2A2A2C;--mute:#A6A29A;--blue:#FF5A68;--rd:#E11D2E}
+.theme-mv .n b{color:var(--ink)}
+/* glossy glass on every themed page: banner fact cards and screenshot frames */
+.cs .facts>div{background-image:linear-gradient(160deg,rgba(255,255,255,.2),rgba(255,255,255,.03) 55%);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 0 0 1px rgba(255,255,255,.06),0 18px 30px -18px rgba(0,0,0,.55);transition:transform .3s ease}
+.theme-lc .facts>div{background-image:linear-gradient(180deg,#fff,#F1EFEA);box-shadow:inset 0 1px 0 #fff,0 22px 34px -18px rgba(0,0,0,.55)}
+.cs .sh figure{background-image:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 45%)}
+[data-theme=dark] .cs .sh figure{background-image:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,0) 45%)}
+
+/* page transition: a curtain in the project's colour */
+#curtain{position:fixed;inset:0;z-index:100;pointer-events:none;background:var(--wc,#1F3DFF);transform:translateY(100%);display:grid;place-items:center;color:#fff;will-change:transform}
+#curtain::before{content:var(--wt,"");font:700 clamp(30px,6vw,64px)/1.1 'Space Grotesk',sans-serif;text-align:center;padding:0 24px;opacity:0;transform:translateY(14px);transition:opacity .35s .15s,transform .45s .15s}
+#curtain::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--wa,#fff);transform:scaleX(0);transform-origin:left;transition:transform .55s .2s}
+#curtain.in{transform:none;transition:transform .5s cubic-bezier(.76,0,.24,1)}
+#curtain.in::before,html[data-wipe]:not([data-wipe-out]) #curtain::before{opacity:1;transform:none}
+#curtain.in::after,html[data-wipe]:not([data-wipe-out]) #curtain::after{transform:scaleX(1)}
+html[data-wipe]:not([data-wipe-out]) #curtain{transform:none}
+html[data-wipe-out] #curtain{transform:translateY(-100%);transition:transform .75s cubic-bezier(.76,0,.24,1)}
+@media(prefers-reduced-motion:reduce){#curtain{display:none}}
