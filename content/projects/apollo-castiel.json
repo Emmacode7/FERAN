@@ -37,7 +37,7 @@
   {
    "label": "What we’ve built",
    "title": "Our own website.",
-   "html": "<p>The team designed and built the agency’s website. I contributed to the frontend build, and a teammate worked on the backend. It hasn’t launched publicly yet.</p>"
+   "html": "<p>The team designed and built the agency’s website. I contributed to the frontend build, and a teammate worked on the backend. The website is now online.</p><p><a class=\"btn\" href=\"https://apollos-creative-forge.onrender.com/\">Visit the agency site ↗</a></p>"
   },
   {
    "label": "The portfolio",
@@ -52,7 +52,7 @@
   {
    "label": "Where it goes next",
    "title": "Honest about the stage.",
-   "html": "<p>This page will grow into a full case study once the agency’s site is live and its first client work is public. Until then, I’d rather show you what exists than claim what doesn’t.</p>"
+   "html": "<p>This page will grow into a full case study once its first client work is public. Until then, I’d rather show you what exists than claim what doesn’t.</p>"
   }
  ],
  "theme": "apollo",

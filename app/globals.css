@@ -232,3 +232,24 @@ nav a{position:relative}nav a::after{content:"";position:absolute;left:0;bottom:
 html[data-wipe]:not([data-wipe-out]) #curtain{transform:none}
 html[data-wipe-out] #curtain{transform:translateY(-100%);transition:transform .75s cubic-bezier(.76,0,.24,1)}
 @media(prefers-reduced-motion:reduce){#curtain{display:none}}
+
+/* opening sequence (first visit per session) */
+#intro{position:fixed;inset:0;z-index:200;display:none;place-items:center;background:#0E0E0E;color:#F5F3EE;transition:transform .85s cubic-bezier(.76,0,.24,1);cursor:pointer}
+html[data-intro]{overflow:hidden}html[data-intro] #intro{display:grid}html[data-intro-out] #intro{transform:translateY(-100%)}
+.in-box{display:grid;justify-items:center;gap:18px;text-align:center;padding:24px}
+.in-mark{position:relative;width:clamp(120px,22vw,190px);aspect-ratio:1}.in-mark svg{position:absolute;inset:0;width:100%;height:100%}.in-mark .m0{opacity:.16}.in-mark .m1{clip-path:inset(calc(100% - var(--p,0) * 1%) 0 0 0)}
+.in-n{display:flex;align-items:baseline;gap:6px;font:700 clamp(54px,12vw,110px)/1 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums}.in-n span{font-size:.35em;color:#7B90FF}
+#intro p{margin:0;color:#BDB9B0;font-size:clamp(14px,2.4vw,18px)}
+#intro small{position:absolute;bottom:26px;color:#8A8680;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+@media(prefers-reduced-motion:reduce){#intro{display:none!important}html[data-intro]{overflow:auto}}
+/* skills strip */
+.strip{overflow:hidden;border-top:1px solid var(--grey);border-bottom:1px solid var(--grey);padding:22px 0;margin-top:8px}
+.strip .track{display:flex;width:max-content;animation:marq 40s linear infinite}.strip:hover .track{animation-play-state:paused}
+.strip .set{display:flex;flex:none;align-items:center}
+.strip span{font:700 clamp(30px,5.5vw,60px)/1 'Space Grotesk',sans-serif;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap;padding:0 .5em;color:var(--ink)}
+.strip span:nth-of-type(even){color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.strip i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+@keyframes marq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip .track{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.strip .dup{display:none}}
+
+.sh.sm figure{max-width:320px}

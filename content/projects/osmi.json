@@ -50,6 +50,11 @@
    "html": "<ul><li><b>Reliable payments.</b> Verifying payments correctly, including bank transfers, and making sure every purchase produces a certificate.</li><li><b>Certificates at scale.</b> Automated certificate generation hit Google account limits, so I reworked how the system authenticates with Google.</li><li><b>A live migration.</b> I moved the backend to a dedicated service while keeping the same API, so existing accounts kept working.</li><li><b>Hardening.</b> Server-side price checks, rate limiting and safer error handling.</li></ul>"
   },
   {
+   "label": "Recognition",
+   "title": "Recognised for innovation.",
+   "html": "<p>In 2026, Leisure Court received the Africa Property Ownership Innovation Award at the Africa Housing Awards 2026 for the One Square Metre Initiative. The initiative is Leisure Court’s idea. I designed and built the platform behind it.</p><div class=\"sh sm\"><figure><img loading=\"lazy\" src=\"/award-1.webp\" alt=\"The Africa Housing Awards 2026 trophy, shaped like the African continent\"><figcaption>The trophy, Africa Housing Awards 2026</figcaption></figure></div>"
+  },
+  {
    "label": "Outcome",
    "title": "Real people, real purchases.",
    "html": "<div class=\"n\"><div><b>90+</b><small>registered accounts</small></div><div><b>20+</b><small>completed purchases</small></div></div><p class=\"sm\" style=\"color:var(--mute);font-size:14px\">Platform records, as of November 2026.</p><p><a class=\"btn\" href=\"https://onesquaremetre.leisurecourt.ng/\">Visit the live site ↗</a></p>"
